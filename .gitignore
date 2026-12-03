@@ -1,0 +1,12 @@
+/target/
+**/*.rs.bk
+*.exe
+*.pdb
+*.log
+.env
+.env.*
+*.json
+!Cargo.toml
+Cargo.lock
+.DS_Store
+Thumbs.db

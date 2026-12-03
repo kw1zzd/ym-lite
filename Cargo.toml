@@ -1,0 +1,27 @@
+[package]
+name = "ym-lite"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aes = "0.9"
+ctr = "0.10"
+directories = "6"
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "system_fonts", "accesskit", "clipboard", "links"] }
+hex = "0.4"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+raw-window-handle = "0.6"
+reqwest = { version = "0.13", default-features = false, features = ["rustls"] }
+rodio = "0.23"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+souvlaki = "0.9"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+tray-icon = "0.28"
+yamu = { version = "0.1.2", features = ["oauth", "credentials", "downloads", "lyrics"] }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = true
