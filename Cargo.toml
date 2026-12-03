@@ -2,6 +2,9 @@
 name = "ym-lite"
 version = "0.1.0"
 edition = "2024"
+description = "Lightweight native Yandex Music desktop client in Rust optimized for gaming"
+license = "MIT"
+repository = "https://github.com/kw1zzd/ym-lite"
 
 [dependencies]
 aes = "0.9"
